@@ -2,7 +2,6 @@ import { getLanguage } from "obsidian";
 
 const en = {
 	pickerPlaceholder: "Pick a format for today's Hijri date",
-	copied: "On your clipboard: {0}",
 	noEditor: "Open a note in edit mode first.",
 	noDate: "No date found. Select a date such as 2026-12-08 or 1448-06-28.",
 	invalidGregorian: "There is no such day in the Gregorian calendar.",
@@ -32,7 +31,6 @@ type Key = keyof typeof en;
 
 const ar: Record<Key, string> = {
 	pickerPlaceholder: "اختر صيغة تاريخ اليوم الهجري",
-	copied: "نُسخ التاريخ: {0}",
 	noEditor: "افتح ملاحظة في وضع التحرير أولًا.",
 	noDate: "لا يوجد تاريخ. حدّد تاريخًا مثل 2026-12-08 أو 1448-06-28.",
 	invalidGregorian: "لا يوجد يوم بهذا التاريخ في التقويم الميلادي.",
