@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Removed clipboard access: dates are written into notes only
+- Release files are now built by GitHub Actions with signed build provenance
+
 ## 1.0.0
 
 First release.
