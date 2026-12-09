@@ -1,0 +1,94 @@
+.hasbati-hijri-hidden {
+	display: none;
+}
+
+.hasbati-hijri-option-text {
+	font-size: var(--font-ui-medium);
+}
+
+.hasbati-hijri-option-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.hasbati-hijri-calendar {
+	max-width: 32rem;
+	padding: var(--size-4-3);
+	border: var(--border-width) solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background-color: var(--background-primary-alt);
+}
+
+.hasbati-hijri-calendar-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--size-4-2);
+	margin-bottom: var(--size-4-3);
+}
+
+.hasbati-hijri-calendar-titles {
+	text-align: center;
+}
+
+.hasbati-hijri-calendar-title {
+	font-size: var(--font-ui-large);
+	font-weight: var(--font-semibold);
+}
+
+.hasbati-hijri-calendar-subtitle {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.hasbati-hijri-calendar-grid {
+	display: grid;
+	grid-template-columns: repeat(7, 1fr);
+	gap: var(--size-2-2);
+}
+
+.hasbati-hijri-calendar-weekday {
+	text-align: center;
+	font-size: var(--font-ui-smaller);
+	color: var(--text-faint);
+	padding-bottom: var(--size-2-2);
+}
+
+.hasbati-hijri-calendar-cell {
+	min-height: 3rem;
+	padding: var(--size-2-2);
+	border-radius: var(--radius-s);
+	background-color: var(--background-secondary);
+	text-align: center;
+}
+
+.hasbati-hijri-calendar-cell.is-empty {
+	background-color: transparent;
+}
+
+.hasbati-hijri-calendar-cell.is-today {
+	background-color: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.hasbati-hijri-calendar-day {
+	font-size: var(--font-ui-medium);
+	font-weight: var(--font-semibold);
+}
+
+.hasbati-hijri-calendar-gregorian {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.hasbati-hijri-calendar-cell.is-today .hasbati-hijri-calendar-gregorian {
+	color: var(--text-on-accent);
+}
+
+.hasbati-hijri-calendar-today {
+	margin-top: var(--size-4-3);
+}
+
+.hasbati-hijri-calendar-error {
+	color: var(--text-error);
+}

@@ -1,0 +1,10 @@
+{
+	"id": "hasbati-hijri-date",
+	"name": "Hasbati Hijri Date",
+	"version": "1.0.0",
+	"minAppVersion": "1.8.7",
+	"description": "Insert Umm al-Qura Hijri dates into notes, convert Gregorian dates, add a Hijri date property, and embed monthly Hijri calendars.",
+	"author": "Hasbati",
+	"authorUrl": "https://hasbati.com",
+	"isDesktopOnly": false
+}
