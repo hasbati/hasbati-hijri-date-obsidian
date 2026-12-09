@@ -1,6 +1,6 @@
 {
 	"name": "hasbati-hijri-date-obsidian",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Hijri date tools for Obsidian notes",
 	"main": "main.js",
 	"type": "module",
