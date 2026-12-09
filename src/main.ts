@@ -44,12 +44,6 @@ export default class HasbatiHijriPlugin extends Plugin {
 		});
 
 		this.addCommand({
-			id: "copy-today",
-			name: "Copy today's Hijri date",
-			callback: () => this.copyToday(),
-		});
-
-		this.addCommand({
 			id: "convert-date",
 			name: "Convert date between Gregorian and Hijri",
 			editorCallback: (editor: Editor) => this.convert(editor),
@@ -118,12 +112,6 @@ export default class HasbatiHijriPlugin extends Plugin {
 		}).open();
 	}
 
-	private async copyToday(): Promise<void> {
-		const text = this.todayText();
-		await navigator.clipboard.writeText(text);
-		new Notice(t("copied", text));
-	}
-
 	private convert(editor: Editor): void {
 		const outcome = convertDates(editor, this.settings);
 		if (outcome.converted > 0) {
@@ -150,7 +138,7 @@ export default class HasbatiHijriPlugin extends Plugin {
 		this.registerDomEvent(this.statusBarEl, "click", () => {
 			const editor = this.app.workspace.activeEditor?.editor;
 			if (editor) this.pickAndInsert(editor);
-			else void this.copyToday();
+			else new Notice(t("noEditor"));
 		});
 		this.refreshStatusBar();
 		this.registerInterval(window.setInterval(() => this.refreshStatusBar(), 60 * 1000));
